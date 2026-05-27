@@ -47,5 +47,4 @@ const ImagePreview = (props) => {
         </div>
     );
 };
-
 export default ImagePreview;
